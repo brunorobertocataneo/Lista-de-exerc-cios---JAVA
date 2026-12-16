@@ -15,7 +15,7 @@ public class Atividade2 {
         System.out.println(valorkw);
 
         System.out.println("O valor a ser pago é: ");
-        double valor_pagar = (minimo * quilowatts);
+        double valor_pagar = (valorkw * quilowatts);
         System.out.println(valor_pagar);
 
 
