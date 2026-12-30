@@ -10,6 +10,14 @@ public class Atividade10 {
         System.out.println("Digite 10 números inteiros:");
         for (int i = 0; i < 10; i++) {
             System.out.print("Número " + (i + 1) + ": ");
+            while (!scanner.hasNextInt()) {
+                if (!scanner.hasNext()) {
+                    System.out.println("Entrada encerrada antes dos dez números.");
+                    return;
+                }
+                scanner.next();
+                System.out.print("Digite um número inteiro: ");
+            }
             numeros[i] = scanner.nextInt();
         }
 
